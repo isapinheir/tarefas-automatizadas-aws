@@ -1,4 +1,4 @@
-# Executando Tarefas Automatizadas com Lambda Function e S3
+# 🏗️ Executando Tarefas Automatizadas com Lambda Function e S3
 
 Este repositório documenta um desafio do bootcamp **"GFT - Fundamentos de Cloud com AWS"**, da plataforma DIO, apresentando o desenvolvimento de um caso real de arquitetura orientada a eventos (*Event-Driven Architecture*), onde relatórios de vendas diárias em formato `.csv` são processados via computação *Serverless* e consolidados em um banco de dados.
 
@@ -11,7 +11,7 @@ Uma rede de lojas gera relatórios diários de vendas. O objetivo deste projeto 
 2. O upload dispara instantaneamente um evento que acorda uma função **AWS Lambda**.
 3. A Lambda baixa o arquivo, processa suas linhas, calcula o faturamento total e armazena os dados consolidados no **Amazon DynamoDB** para consumo de dashboards de negócios.
 
-## 🏗️ O Diagrama da Solução
+## O Diagrama da Solução
 
 ```mermaid
 graph LR
